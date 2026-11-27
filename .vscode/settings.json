@@ -1,0 +1,13 @@
+{
+  "files.exclude": {
+    "**/.android-sdk": true,
+    "**/.gradle": true,
+    "**/build": true
+  },
+  "search.exclude": {
+    "**/.android-sdk": true,
+    "**/.gradle": true,
+    "**/build": true
+  },
+  "java.jdt.ls.java.home": "C:\\Program Files\\Java\\jdk-23"
+}
